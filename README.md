@@ -2,6 +2,10 @@
 
 An agentic research assistant that turns a natural-language research prompt into a structured, source-backed report. The backend is built with **FastAPI** and **LangGraph**, uses **Tavily** for web search, and supports multiple LLM providers with automatic fallback.
 
+## Live demo
+
+Try the deployed application: [AI Research Assistant](https://ai-research-assistant-one-red.vercel.app/)
+
 ## What it does
 
 1. Accepts a research prompt through the FastAPI research endpoint.
